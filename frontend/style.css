@@ -1,0 +1,13 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+.filters {
+    margin-bottom: 10px;
+}
+
+#recentIncidents {
+    list-style: none;
+    padding-left: 0;
+}

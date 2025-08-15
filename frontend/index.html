@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Crime Data Visualization Map</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+</head>
+<body>
+    <h2>Crime Data Visualization Map</h2>
+
+    <div class="filters">
+        Crime type:
+        <select id="crimeType">
+            <option value="All">All</option>
+            <option value="Theft">Theft</option>
+            <option value="Burglary">Burglary</option>
+            <option value="Assault">Assault</option>
+            <option value="Robbery">Robbery</option>
+        </select>
+        Start: <input type="date" id="startDate">
+        End: <input type="date" id="endDate">
+        <button onclick="applyFilters()">Apply</button>
+    </div>
+
+    <div id="map" style="height: 500px;"></div>
+
+    <h3>Recent Incidents</h3>
+    <ul id="recentIncidents"></ul>
+
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
